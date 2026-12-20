@@ -17,3 +17,4 @@ const entry =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+// Steam fades quickly, but a missed greeting lingers until somebody finally presses send.
